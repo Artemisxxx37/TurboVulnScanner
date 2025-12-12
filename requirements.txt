@@ -7,3 +7,4 @@ python>=3.7
 
 # Optional but recommended for better performance
 aiohttp>=3.8.0
+urllib3>=2.6.0 # not directly required, pinned by Snyk to avoid a vulnerability
